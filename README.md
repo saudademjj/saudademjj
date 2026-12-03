@@ -48,6 +48,17 @@ Working primarily with **Rust**, **TypeScript**, **Go**, and **Python**.
       </p>
       <p><a href="https://github.com/saudademjj/drizzle-migration-guard/releases/latest">Release</a> · <a href="https://github.com/saudademjj/drizzle-migration-guard">Repository</a></p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/saudademjj/factorio-ai-commander">factorio-ai-commander</a></h3>
+      <p>AI engineer teammate for Factorio 2.1 (Base + Space Age) via Lua mod, RCON, and MCP. Plans factories and builds in-game without cheats.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Factorio-2.1-D97706?style=flat-square&labelColor=0F172A" alt="Factorio 2.1" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff" alt="Python" />
+        <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=fff" alt="Lua" />
+        <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" alt="MCP" />
+      </p>
+      <p><a href="https://github.com/saudademjj/factorio-ai-commander/blob/main/docs/en/USER_GUIDE.md">User Guide</a> · <a href="https://github.com/saudademjj/factorio-ai-commander">Repository</a></p>
+    </td>
   </tr>
 </table>
 
