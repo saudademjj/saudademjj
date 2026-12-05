@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://saudade.me/">
     <img src="https://img.shields.io/badge/Website-saudade.me-0F172A?style=flat-square&labelColor=0D6B4E" alt="Website" />
-  </a>
-  <a href="mailto:m31231234@gmail.com">
-    <img src="https://img.shields.io/badge/Email-m31231234%40gmail.com-0F172A?style=flat-square&labelColor=9F1239&logo=gmail&logoColor=fff" alt="Email" />
-  </a>
   <a href="https://github.com/saudademjj?tab=repositories&type=source">
     <img src="https://img.shields.io/badge/Open_Source-Products-0F172A?style=flat-square&labelColor=1E3A5F" alt="Open Source Products" />
   </a>
