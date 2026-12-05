@@ -26,14 +26,15 @@ Working primarily with **Rust**, **TypeScript**, **Go**, and **Python**.
       <p><a href="https://github.com/saudademjj/islet-launcher/releases/latest">Download</a> · <a href="https://github.com/saudademjj/islet-launcher">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saudademjj/luopan">luopan (罗盘)</a></h3>
-      <p>Budget-first, scope-limited, source-verified travel itinerary planning skill for AI agents.</p>
+      <h3><a href="https://github.com/saudademjj/factorio-ai-commander">factorio-ai-commander</a></h3>
+      <p>AI engineer teammate for Factorio 2.1 (Base + Space Age) via Lua mod, RCON, and MCP. Plans factories and builds in-game without cheats.</p>
       <p>
-        <a href="https://github.com/saudademjj/luopan/releases/latest"><img src="https://img.shields.io/github/v/tag/saudademjj/luopan?style=flat-square&label=version&color=1E52B8&labelColor=0F172A" alt="luopan Version" /></a>
-        <img src="https://img.shields.io/badge/Agent_Skill-4F46E5?style=flat-square" alt="Agent Skill" />
-        <img src="https://img.shields.io/badge/MIT-0F172A?style=flat-square" alt="MIT" />
+        <img src="https://img.shields.io/badge/Factorio-2.1-D97706?style=flat-square&labelColor=0F172A" alt="Factorio 2.1" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff" alt="Python" />
+        <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=fff" alt="Lua" />
+        <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" alt="MCP" />
       </p>
-      <p><a href="https://saudade.me/luopan/">Docs</a> · <a href="https://github.com/saudademjj/luopan">Repository</a></p>
+      <p><a href="https://github.com/saudademjj/factorio-ai-commander/blob/main/docs/en/USER_GUIDE.md">User Guide</a> · <a href="https://github.com/saudademjj/factorio-ai-commander">Repository</a></p>
     </td>
   </tr>
   <tr>
@@ -49,15 +50,14 @@ Working primarily with **Rust**, **TypeScript**, **Go**, and **Python**.
       <p><a href="https://github.com/saudademjj/drizzle-migration-guard/releases/latest">Release</a> · <a href="https://github.com/saudademjj/drizzle-migration-guard">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saudademjj/factorio-ai-commander">factorio-ai-commander</a></h3>
-      <p>AI engineer teammate for Factorio 2.1 (Base + Space Age) via Lua mod, RCON, and MCP. Plans factories and builds in-game without cheats.</p>
+      <h3><a href="https://github.com/saudademjj/luopan">luopan (罗盘)</a></h3>
+      <p>Budget-first, scope-limited, source-verified travel itinerary planning skill for AI agents.</p>
       <p>
-        <img src="https://img.shields.io/badge/Factorio-2.1-D97706?style=flat-square&labelColor=0F172A" alt="Factorio 2.1" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff" alt="Python" />
-        <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=fff" alt="Lua" />
-        <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" alt="MCP" />
+        <a href="https://github.com/saudademjj/luopan/releases/latest"><img src="https://img.shields.io/github/v/tag/saudademjj/luopan?style=flat-square&label=version&color=1E52B8&labelColor=0F172A" alt="luopan Version" /></a>
+        <img src="https://img.shields.io/badge/Agent_Skill-4F46E5?style=flat-square" alt="Agent Skill" />
+        <img src="https://img.shields.io/badge/MIT-0F172A?style=flat-square" alt="MIT" />
       </p>
-      <p><a href="https://github.com/saudademjj/factorio-ai-commander/blob/main/docs/en/USER_GUIDE.md">User Guide</a> · <a href="https://github.com/saudademjj/factorio-ai-commander">Repository</a></p>
+      <p><a href="https://saudade.me/luopan/">Docs</a> · <a href="https://github.com/saudademjj/luopan">Repository</a></p>
     </td>
   </tr>
 </table>
@@ -101,12 +101,12 @@ Selected merged pull requests to open-source projects:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=saudademjj&show_icons=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=3fb950&text_color=c9d1d9&hide_title=true&hide_rank=true" />
-    <img src="https://github-readme-stats.vercel.app/api?username=saudademjj&show_icons=true&hide_border=true&bg_color=00000000&title_color=0969da&icon_color=1a7f37&text_color=24292f&hide_title=true&hide_rank=true" width="420" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saudademjj/saudademjj/main/profile/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/saudademjj/saudademjj/main/profile/stats-light.svg" width="420" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=saudademjj&layout=compact&hide_border=true&bg_color=00000000&title_color=58a6ff&text_color=c9d1d9&langs_count=6" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saudademjj&layout=compact&hide_border=true&bg_color=00000000&title_color=0969da&text_color=24292f&langs_count=6" width="340" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/saudademjj/saudademjj/main/profile/top-langs-dark.svg" />
+    <img src="https://raw.githubusercontent.com/saudademjj/saudademjj/main/profile/top-langs-light.svg" width="340" alt="Top Languages" />
   </picture>
 </p>
 
