@@ -2,6 +2,9 @@
   <a href="https://saudade.me/">
     <img src="https://img.shields.io/badge/Website-saudade.me-0F172A?style=flat-square&labelColor=0D6B4E" alt="Website" />
   </a>
+  <a href="mailto:m31231234@gmail.com">
+    <img src="https://img.shields.io/badge/Email-m31231234%40gmail.com-0F172A?style=flat-square&labelColor=9F1239&logo=gmail&logoColor=fff" alt="Email" />
+  </a>
   <a href="https://github.com/saudademjj?tab=repositories&type=source">
     <img src="https://img.shields.io/badge/Open_Source-Products-0F172A?style=flat-square&labelColor=1E3A5F" alt="Open Source Products" />
   </a>
@@ -26,15 +29,16 @@ Working primarily with **Rust**, **TypeScript**, **Go**, and **Python**.
       <p><a href="https://github.com/saudademjj/islet-launcher/releases/latest">Download</a> · <a href="https://github.com/saudademjj/islet-launcher">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/saudademjj/factorio-ai-commander">factorio-ai-commander</a></h3>
-      <p>AI engineer teammate for Factorio 2.1 (Base + Space Age) via Lua mod, RCON, and MCP. Plans factories and builds in-game without cheats.</p>
+      <h3><a href="https://github.com/saudademjj/factorio-ai-commander-space-age">Factorio AI Commander</a></h3>
+      <p>AI engineer teammate for Factorio 2.1 and Space Age. Plans factories and builds them in-game without cheats, from game chat or any MCP client.</p>
       <p>
+        <a href="https://github.com/saudademjj/factorio-ai-commander-space-age/releases/latest"><img src="https://img.shields.io/github/v/release/saudademjj/factorio-ai-commander-space-age?style=flat-square&color=D97706&labelColor=0F172A" alt="Factorio AI Commander Release" /></a>
         <img src="https://img.shields.io/badge/Factorio-2.1-D97706?style=flat-square&labelColor=0F172A" alt="Factorio 2.1" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff" alt="Python" />
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=fff" alt="Rust" />
         <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=fff" alt="Lua" />
         <img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square" alt="MCP" />
       </p>
-      <p><a href="https://github.com/saudademjj/factorio-ai-commander/blob/main/docs/en/USER_GUIDE.md">User Guide</a> · <a href="https://github.com/saudademjj/factorio-ai-commander">Repository</a></p>
+      <p><a href="https://github.com/saudademjj/factorio-ai-commander-space-age/releases/latest">Download</a> · <a href="https://github.com/saudademjj/factorio-ai-commander-space-age/wiki">Wiki</a> · <a href="https://github.com/saudademjj/factorio-ai-commander-space-age">Repository</a> · <a href="https://github.com/saudademjj/factorio-ai-commander">Python edition</a></p>
     </td>
   </tr>
   <tr>
