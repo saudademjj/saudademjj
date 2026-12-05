@@ -77,6 +77,8 @@ Working primarily with **Rust**, **TypeScript**, **Go**, and **Python**.
 
 Selected merged pull requests to open-source projects:
 
+- [nushell/nushell#19675](https://github.com/nushell/nushell/pull/19675) · [Effect-TS/effect#11019](https://github.com/Effect-TS/effect/pull/11019) · [lance-format/lance#11600](https://github.com/lance-format/lance/pull/11600) · [markedjs/marked#4290](https://github.com/markedjs/marked/pull/4290) · [markedjs/marked#4291](https://github.com/markedjs/marked/pull/4291)
+- [Nano-Collective/nanocoder#2541](https://github.com/Nano-Collective/nanocoder/pull/2541) · [TabularisDB/tabularis#1720](https://github.com/TabularisDB/tabularis/pull/1720) · [super-productivity#12198](https://github.com/super-productivity/super-productivity/pull/12198) · [super-productivity#12199](https://github.com/super-productivity/super-productivity/pull/12199) · [super-productivity#12187](https://github.com/super-productivity/super-productivity/pull/12187)
 - [pandas-dev/pandas#64649](https://github.com/pandas-dev/pandas/pull/64649) · [renovatebot/renovate#42012](https://github.com/renovatebot/renovate/pull/42012) · [super-productivity#6885](https://github.com/super-productivity/super-productivity/pull/6885) · [react-jsonschema-form#4994](https://github.com/rjsf-team/react-jsonschema-form/pull/4994)
 - [orhun/git-cliff#1450](https://github.com/orhun/git-cliff/pull/1450) · [Flagsmith/flagsmith#6993](https://github.com/Flagsmith/flagsmith/pull/6993) · [ngrx/platform#5119](https://github.com/ngrx/platform/pull/5119) · [komodorio/helm-dashboard#667](https://github.com/komodorio/helm-dashboard/pull/667) · [topoteretes/cognee#2434](https://github.com/topoteretes/cognee/pull/2434)
 
