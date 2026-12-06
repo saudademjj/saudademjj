@@ -55,9 +55,9 @@ Building small, fast open-source software in **Rust**, **TypeScript**, and **Go*
 ## Selected Open-Source Contributions
 
 - **[libarchive/libarchive](https://github.com/libarchive/libarchive)**: bounded 7zip `numPackStreams` against remaining header bytes before `calloc` ([#3943](https://github.com/libarchive/libarchive/pull/3943)) and included `name_pad` in cpio filename read-ahead ([#3940](https://github.com/libarchive/libarchive/pull/3940))
+- **[c-ares/c-ares](https://github.com/c-ares/c-ares)**: fixed `ares_dns_parse` to accept valid 0-octet CAA record values per RFC 8659 ([#1454](https://github.com/c-ares/c-ares/pull/1454))
 - **[lance-format/lance](https://github.com/lance-format/lance)**: computed per-version reach for fragment-reuse index cleanup ([#11600](https://github.com/lance-format/lance/pull/11600))
-- **[Effect-TS/effect](https://github.com/Effect-TS/effect)**: surfaced typed `KeyValueStoreError` failures in `BrowserKeyValueStore.layerIndexedDb` ([#11019](https://github.com/Effect-TS/effect/pull/11019))
+- **[nushell/nushell](https://github.com/nushell/nushell)**: replaced `Span::unknown()` with accurate source spans in `semver` bump errors ([#19675](https://github.com/nushell/nushell/pull/19675))
 - **[markedjs/marked](https://github.com/markedjs/marked)**: preserved lexer state across quoted list continuations ([#4290](https://github.com/markedjs/marked/pull/4290)) and allowed zero-padded ordered lists starting at 1 to interrupt paragraphs ([#4291](https://github.com/markedjs/marked/pull/4291))
 - **[super-productivity/super-productivity](https://github.com/super-productivity/super-productivity)**: persisted repaired archive snapshots after hydration ([#12198](https://github.com/super-productivity/super-productivity/pull/12198)), kept unparseable synced task rows ([#12199](https://github.com/super-productivity/super-productivity/pull/12199)), and added schedule drag timespan preview ([#6885](https://github.com/super-productivity/super-productivity/pull/6885))
 - **[orhun/git-cliff](https://github.com/orhun/git-cliff)**: split environment path lists properly for `clap` argument parsing ([#1450](https://github.com/orhun/git-cliff/pull/1450))
-- **[TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)**: added Graphviz DOT export for ER diagrams ([#1720](https://github.com/TabularisDB/tabularis/pull/1720))
