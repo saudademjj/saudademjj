@@ -32,13 +32,13 @@ Building small, fast open-source software in **Rust**, **TypeScript**, and **Go*
         </picture>
       </a>
       <h3><a href="https://github.com/saudademjj/islet-launcher">Islet (草岛)</a></h3>
-      <p>Tiny, fast, cross-platform launcher for Minecraft: Java Edition built with Rust and Tauri (5 MB Windows installer). Modrinth &amp; CurseForge sync, encrypted Scaffolding (<code>U/</code>) P2P room codes, and automated crash diagnostics.</p>
+      <p>Small, fast, cross-platform launcher for Minecraft: Java Edition built with Rust and Tauri (5 MB Windows installer). Modrinth &amp; CurseForge mod management, encrypted Scaffolding (<code>U/</code>) peer-to-peer multiplayer, and automated crash diagnosis.</p>
       <p>
         <a href="https://github.com/saudademjj/islet-launcher/releases/latest"><img src="https://img.shields.io/github/v/release/saudademjj/islet-launcher?style=flat-square&color=0D6B4E&labelColor=09090B" alt="Islet Release" /></a>
         <img src="https://img.shields.io/badge/Rust-09090B?style=flat-square&logo=rust&logoColor=fff" alt="Rust" />
         <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=000" alt="Tauri" />
       </p>
-      <p><a href="https://github.com/saudademjj/islet-launcher/releases/latest">Download</a> · <a href="https://github.com/saudademjj/islet-launcher">Repository</a></p>
+      <p><a href="https://saudade.me/islet-launcher/?lang=en">Website</a> · <a href="https://github.com/saudademjj/islet-launcher/releases/latest">Download</a> · <a href="https://github.com/saudademjj/islet-launcher">Repository</a></p>
     </td>
   </tr>
 </table>
