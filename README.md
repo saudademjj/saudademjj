@@ -4,7 +4,7 @@
   </a>
 </p>
 
-Building small, fast open-source software in **Rust**, **TypeScript**, and **Go** — desktop apps, game AI agents, and systems tools.
+Building small, fast open-source software in **Rust**, **TypeScript**, and **Go**: desktop apps, game AI agents, and systems tools.
 
 ## Open-Source Products
 
@@ -47,7 +47,7 @@ Building small, fast open-source software in **Rust**, **TypeScript**, and **Go*
 
 | Project | Summary | Stack |
 |---|---|---|
-| [message](https://github.com/saudademjj/message) | Zero-knowledge E2E encrypted relay with client-side RSA-OAEP & AES-GCM | Go · WebSocket · React 19 · Web Crypto |
+| [message](https://github.com/saudademjj/message) | Zero-knowledge E2E encrypted chat relay using client-side X3DH, Double Ratchet (P-256), and AES-GCM | Go · WebSocket · React 19 · Web Crypto |
 | [endless-puzzle-maze](https://github.com/saudademjj/endless-puzzle-maze) | Zero-dependency 16×16 pixel 2D logic maze with modular room generation ([live](https://saudade.me/endless-puzzle-maze/)) | JavaScript · Canvas |
 
 Also contributed fixes to **Lance**, **Nushell**, **Effect**, **Marked**, **git-cliff**, and other open-source projects ([merged PRs](https://github.com/pulls?q=is%3Apr+author%3Asaudademjj+is%3Amerged+-user%3Asaudademjj)).
