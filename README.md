@@ -47,7 +47,7 @@ Building small, fast open-source software in **Rust**, **TypeScript**, and **Go*
 
 | Project | Summary | Stack |
 |---|---|---|
-| [pingshui-gpt](https://github.com/saudademjj/pingshui-gpt) | 29.4M character-level Chinese classical poetry GPT (RoPE, SwiGLU, QK-Norm) with strict Pingshui rhyme constrained decoding ([weights](https://huggingface.co/lixdj/pingshui-gpt)) | PyTorch · FastAPI |
+| [pingshui-gpt](https://github.com/saudademjj/pingshui-gpt) | Character-level Chinese classical poetry GPTs trained from scratch (29.4M to 185.1M parameters), with constrained decoding for strict Pingshui rhyme ([weights](https://huggingface.co/lixdj/pingshui-gpt)) | PyTorch · FastAPI |
 | [message](https://github.com/saudademjj/message) | Zero-knowledge E2E encrypted chat relay using client-side X3DH, Double Ratchet (P-256), and AES-GCM | Go · WebSocket · React 19 · Web Crypto |
 | [drizzle-migration-guard](https://github.com/saudademjj/drizzle-migration-guard) | GitHub Action that detects Drizzle ORM migration collisions and explains them directly in pull requests ([release](https://github.com/saudademjj/drizzle-migration-guard/releases/latest)) | TypeScript · GitHub Actions |
 | [luopan](https://github.com/saudademjj/luopan) | Budget-first, source-verified travel itinerary planning skill for AI agents ([site](https://saudade.me/luopan/)) | Agent Skills · Markdown |
